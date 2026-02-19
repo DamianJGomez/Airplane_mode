@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DOC-BILLETE-.#####",
+ "creation": "2026-02-18 10:39:49.482748",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "seccion_pasajero",
+  "pasajero",
+  "col_1",
+  "vuelo",
+  "seccion_vuelo",
+  "aeropuerto_de_origen",
+  "codigo_fuente_del_aeropuerto",
+  "col_2",
+  "aeropuerto_de_destino",
+  "codigo_de_aeropuerto_de_destino",
+  "detalles_de_la_salida_section",
+  "fecha_de_salida",
+  "hora_de_salida",
+  "column_break_wqgro",
+  "duracion_de_vuelo",
+  "amended_from",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "seccion_pasajero",
+   "fieldtype": "Section Break",
+   "label": "Informacion del pasajero"
+  },
+  {
+   "fieldname": "pasajero",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Pasajero",
+   "options": "nombre_cliente",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vuelo",
+   "fieldtype": "Link",
+   "label": "Vuelo",
+   "options": "Aeropuerto",
+   "reqd": 1
+  },
+  {
+   "fieldname": "seccion_vuelo",
+   "fieldtype": "Section Break",
+   "label": "Informacion de vuelo"
+  },
+  {
+   "fieldname": "aeropuerto_de_origen",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Aeropuerto de origen",
+   "options": "Aeropuerto",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "aeropuerto_de_origen.c\u00f3digo",
+   "fieldname": "codigo_fuente_del_aeropuerto",
+   "fieldtype": "Read Only",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Codigo fuente del aeropuerto",
+   "options": "Source Airport",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "aeropuerto_de_destino",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Aeropuerto de destino",
+   "options": "Aeropuerto",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "aeropuerto_de_destino.c\u00f3digo",
+   "fieldname": "codigo_de_aeropuerto_de_destino",
+   "fieldtype": "Read Only",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Codigo de aeropuerto de destino",
+   "options": "Destination Airport",
+   "reqd": 1
+  },
+  {
+   "fieldname": "detalles_de_la_salida_section",
+   "fieldtype": "Section Break",
+   "label": "Detalles de la salida"
+  },
+  {
+   "fetch_from": "amended_from.aeropuerto_de_origen",
+   "fieldname": "fecha_de_salida",
+   "fieldtype": "Date",
+   "label": "Fecha de salida",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "amended_from.duracion_de_vuelo",
+   "fieldname": "hora_de_salida",
+   "fieldtype": "Datetime",
+   "label": "Hora de salida",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wqgro",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "duracion_de_vuelo",
+   "fieldtype": "Duration",
+   "label": "Duracion de vuelo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Billete de avion",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Booked",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Estado",
+   "options": "Booked\nChecked-In\nBoarded",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-19 10:27:55.069029",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Billete de avion",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Gray",
+   "title": "Booked"
+  },
+  {
+   "color": "Purple",
+   "title": "Checked-In"
+  },
+  {
+   "color": "Green",
+   "title": "Boarded"
+  }
+ ],
+ "track_changes": 1
+}

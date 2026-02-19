@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2026-02-17 18:57:52.837204",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "nombre_cliente",
+  "apellido",
+  "fecha_de_nacimiento"
+ ],
+ "fields": [
+  {
+   "fieldname": "nombre_cliente",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nombre de pila",
+   "reqd": 1
+  },
+  {
+   "fieldname": "apellido",
+   "fieldtype": "Data",
+   "label": "Apellido"
+  },
+  {
+   "fieldname": "fecha_de_nacimiento",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Fecha de nacimiento",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Billete de avion",
+   "link_fieldname": "pasajero"
+  }
+ ],
+ "modified": "2026-02-19 11:30:05.776260",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "nombre_cliente",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "nombre_cliente"
+}

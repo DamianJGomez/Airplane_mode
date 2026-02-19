@@ -1,0 +1,61 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"EvBvA1oefi\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Airplane</span>\",\"col\":12}},{\"id\":\"1RC0fy4Hjn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Operaci\u00f3n de vuelo</b></span>\",\"col\":12}},{\"id\":\"xMg56Y6zOL\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pasajeros\",\"col\":5}},{\"id\":\"okPgZZ6RXO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Aeropuerto\",\"col\":5}},{\"id\":\"m1i3Q4FUqz\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tickets\",\"col\":5}},{\"id\":\"BZoZV2cTu5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Avion\",\"col\":5}}]",
+ "creation": "2026-02-19 10:44:41.186311",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "arrow-up-right",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Airplane",
+ "links": [],
+ "modified": "2026-02-19 11:22:45.433419",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Airplane",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 23.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Pasajeros",
+   "link_to": "nombre_cliente",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Aeropuerto",
+   "link_to": "Aeropuerto",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Tickets",
+   "link_to": "Billete de avion",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Avion",
+   "link_to": "avion",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Airplane"
+}

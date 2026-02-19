@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:",
+ "creation": "2026-02-17 18:47:04.363950",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "modelo",
+  "aerolinea",
+  "capacidad"
+ ],
+ "fields": [
+  {
+   "fieldname": "modelo",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Modelo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "aerolinea",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Aerolinea",
+   "options": "Aerolinea",
+   "reqd": 1
+  },
+  {
+   "fieldname": "capacidad",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Capacidad",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-17 18:47:04.363950",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "avion",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

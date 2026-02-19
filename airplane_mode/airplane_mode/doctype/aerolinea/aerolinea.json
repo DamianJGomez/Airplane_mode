@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-17 18:06:16.353413",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "1995",
+  "955111222",
+  "madrid_spain"
+ ],
+ "fields": [
+  {
+   "fieldname": "1995",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "A\u00f1o de fundaci\u00f3n",
+   "reqd": 1
+  },
+  {
+   "fieldname": "955111222",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "N\u00famero de atenci\u00f3n al cliente",
+   "reqd": 1
+  },
+  {
+   "fieldname": "madrid_spain",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cuartel General",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "avion",
+   "link_fieldname": "Aerolinea"
+  }
+ ],
+ "modified": "2026-02-18 12:27:05.667752",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Aerolinea",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
